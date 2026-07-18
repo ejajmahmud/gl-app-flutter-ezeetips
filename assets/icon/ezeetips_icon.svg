@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="200" fill="#1F3D2B"/>
+
+  <!-- E on left -->
+  <text x="180" y="560"
+        text-anchor="middle"
+        font-size="360"
+        font-weight="900"
+        font-family="Arial, sans-serif"
+        fill="#FFFFFF"
+        opacity="0.08">
+    E
+  </text>
+
+  <!-- Z on right -->
+  <text x="844" y="560"
+        text-anchor="middle"
+        font-size="360"
+        font-weight="900"
+        font-family="Arial, sans-serif"
+        fill="#FFFFFF"
+        opacity="0.08">
+    Z
+  </text>
+
+  <!-- TIP -->
+  <text x="512" y="250"
+        text-anchor="middle"
+        font-size="140"
+        font-weight="900"
+        font-family="Arial, sans-serif"
+        fill="#F4C76A">
+    TIP
+  </text>
+
+  <!-- Calculator -->
+  <rect x="312" y="340" width="400" height="520" rx="60" fill="#F4C76A"/>
+
+  <!-- Screen -->
+  <rect x="360" y="390" width="304" height="90" rx="20" fill="#1F3D2B"/>
+
+  <!-- Buttons -->
+  <g fill="#1F3D2B">
+    <rect x="360" y="530" width="80" height="80" rx="12"/>
+    <rect x="472" y="530" width="80" height="80" rx="12"/>
+    <rect x="584" y="530" width="80" height="80" rx="12"/>
+
+    <rect x="360" y="640" width="80" height="80" rx="12"/>
+    <rect x="472" y="640" width="80" height="80" rx="12"/>
+    <rect x="584" y="640" width="80" height="80" rx="12"/>
+  </g>
+
+</svg>
